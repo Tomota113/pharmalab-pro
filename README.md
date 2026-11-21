@@ -1,14 +1,14 @@
 # 🏥 PharmaLab Pro • Plateforme d'Excellence en Pharmacologie des Antalgiques
 
-## Atelier des cours DFGSP3 (travail local)
+## Atelier des cours DFGSP3
 
-Le portail `index.html` propose maintenant un parcours **Apprendre pas à pas** pour chacun des sept cours PDF du dossier `cours/`. Les parcours couvrent 50 étapes au total, avec une explication courte, une version détaillée, un exemple, une question interactive et un lien vers la page correspondante du PDF. Le bouton **Lire le PDF** ouvre `lire.html`, qui affiche le document original, des repères par thème et un lien vers l'explication correspondante. Un lien direct vers le PDF et un bouton de téléchargement restent disponibles si le navigateur ne prend pas en charge la visionneuse intégrée. Le programme de pharmacie 3 reste consultable comme document de référence. La progression est conservée uniquement dans le navigateur de l'étudiant.
+Le portail `index.html` propose 17 parcours **Apprendre pas à pas** et 95 étapes avec une explication courte, une version détaillée, un exemple, un quiz et un lien vers la page source. La recherche porte sur les titres, les matières et les enseignants. Le bouton **Lire le PDF** ouvre un lecteur avec les repères du cours, un lien de téléchargement et un accès à l’explication correspondante. Le programme de pharmacie 3 reste un document de référence.
 
-Chaque parcours possède une **carte interactive** des notions (34 repères au total), avec une explication et son renvoi au PDF. Sur téléphone, le sommaire et la carte peuvent être dépliés à la demande. Sans numéro d’étape dans le lien, le parcours reprend à la première étape non parcourue. La progression indique les étapes marquées par l’étudiant, sans constituer une évaluation de ses acquis. Les pages de l’atelier déjà mises en cache restent accessibles hors ligne, y compris avec un nouveau lien de cours ou d’étape ; un PDF doit lui-même avoir été chargé et mis en cache pour être disponible sans connexion.
+Sept parcours incluent aussi une **carte interactive** des notions avec leurs renvois au PDF. Sur téléphone, le sommaire et la carte peuvent être dépliés à la demande. Sans numéro d’étape dans le lien, le parcours reprend à la première étape non parcourue. La progression est conservée dans le navigateur. Pour lire un PDF hors ligne, ouvre-le d’abord avec une connexion pour le mettre en cache.
 
 Pour lancer le site localement : `python3 -m http.server 8080`, puis ouvrir `http://localhost:8080/`. Les pages `apprendre.html` et `lire.html` ne se chargent pas correctement par double clic (`file://`) car elles lisent `learning-data.json` via HTTP.
 
-Après une modification de `subjects_data.py` ou `learning_data.py`, régénérer le portail et le catalogue avec `python3 build_clean_dfgsp3.py`. Les PDF de `cours/` sont des copies identiques des cours pertinents présents dans `~/Téléchargements` au moment de cette préparation. Le contenu expliqué reste un support de révision ; le PDF original fait foi pour le cours et les pratiques cliniques doivent suivre les recommandations en vigueur.
+Après une modification de `subjects_data.py`, `learning_data.py` ou `imported_courses.py`, régénérer le portail et le catalogue avec `python3 build_clean_dfgsp3.py`. Les PDF d’origine se trouvent dans `cours/`. Le contenu expliqué sert à la révision.
 
 ---
 

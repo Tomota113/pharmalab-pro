@@ -166,6 +166,264 @@
     }
   },
   {
+    "id": "pharmaco_medicament",
+    "title": "Le médicament",
+    "subject": "Pharmacologie",
+    "teacher": "Pr Sékou Bah",
+    "pages": 25,
+    "file": "cours/pharmacologie/pharmaco_medicament.pdf",
+    "hook": "Ouvre une boîte fictive et identifie ce qui agit, ce qui donne la forme et comment on a étudié le produit.",
+    "objectives": [
+      "Distinguer principe actif et excipient",
+      "Classer un médicament selon le critère choisi",
+      "Expliquer le rôle des phases de développement"
+    ],
+    "steps": [
+      {
+        "page": 6,
+        "title": "À quoi sert un médicament ?",
+        "simple": "Un médicament peut servir à prévenir, à diagnostiquer ou à traiter.",
+        "detail": "La notion de médicament couvre plusieurs finalités. On classe donc d’abord l’usage avant de chercher son mécanisme ou sa forme.",
+        "example": "Un produit de contraste illustre une finalité diagnostique.",
+        "question": "Quelle finalité illustre un produit de contraste ?",
+        "choices": [
+          "Le diagnostic",
+          "La conservation",
+          "La fabrication"
+        ],
+        "correct": 0,
+        "feedback": "Il sert à rendre une information visible lors d’un examen."
+      },
+      {
+        "page": 7,
+        "title": "Principe actif et excipient",
+        "simple": "Le principe actif porte l’action recherchée. Les excipients aident à obtenir une forme utilisable.",
+        "detail": "Un excipient peut jouer un rôle dans la fabrication, la stabilité ou la désagrégation. Deux formes d’un même principe actif peuvent donc avoir des compositions différentes.",
+        "example": "Dans un comprimé fictif, une substance se désagrège au contact de l’eau pour faciliter la libération du principe actif.",
+        "question": "Quel rôle décrit un excipient ?",
+        "choices": [
+          "Aider à obtenir une forme pharmaceutique",
+          "Fixer la cible thérapeutique principale",
+          "Définir la maladie étudiée"
+        ],
+        "correct": 0,
+        "feedback": "La fonction galénique de l’excipient se distingue de l’action recherchée du principe actif."
+      },
+      {
+        "page": 13,
+        "title": "Plusieurs façons de classer",
+        "simple": "Le classement change selon qu’on regarde la structure, l’effet ou l’usage du médicament.",
+        "detail": "Le critère est la question qu’on pose. Une classification chimique compare les squelettes moléculaires. Une classification thérapeutique compare les usages.",
+        "example": "Deux molécules peuvent être rangées ensemble par usage alors que leurs structures diffèrent.",
+        "question": "Quel critère regroupe des médicaments par usage ?",
+        "choices": [
+          "Le critère thérapeutique",
+          "Le critère de structure",
+          "Le critère d’origine"
+        ],
+        "correct": 0,
+        "feedback": "La classe thérapeutique indique l’usage auquel on associe le produit."
+      },
+      {
+        "page": 14,
+        "title": "Voie et délai",
+        "simple": "La voie décrit par où on administre le médicament. La latence décrit le temps avant les premiers effets.",
+        "detail": "Une voie orale suppose des étapes avant le passage dans le sang. Une voie intraveineuse place directement la substance dans la circulation, mais l’apparition de l’effet dépend aussi de la cible.",
+        "example": "Sur le schéma du cours, trace séparément le trajet vers le sang et le délai avant l’effet.",
+        "question": "Que mesure la latence ?",
+        "choices": [
+          "Le délai entre administration et premiers effets",
+          "La durée de conservation",
+          "La durée totale du traitement"
+        ],
+        "correct": 0,
+        "feedback": "La latence se termine à l’apparition des premiers effets."
+      },
+      {
+        "page": 18,
+        "title": "Du laboratoire au suivi",
+        "simple": "Les études explorent d’abord la substance, puis les essais chez l’humain répondent à des questions de plus en plus précises.",
+        "detail": "Les essais précliniques précèdent les essais chez l’humain. La phase I décrit notamment la tolérance, la phase II explore l’efficacité, la phase III la confirme souvent par comparaison et la phase IV poursuit le suivi après mise sur le marché.",
+        "example": "Repère les différents types d’études à la page 18, puis construis une frise avec une question par phase.",
+        "question": "Quelle phase correspond au suivi après commercialisation ?",
+        "choices": [
+          "La phase IV",
+          "La phase I",
+          "La phase II"
+        ],
+        "correct": 0,
+        "feedback": "La surveillance après mise sur le marché contribue à préciser le profil de sécurité."
+      }
+    ]
+  },
+  {
+    "id": "pharmaco_transport",
+    "title": "Transport des médicaments",
+    "subject": "Pharmacologie",
+    "teacher": "Pr Sékou Bah",
+    "pages": 16,
+    "file": "cours/pharmacologie/pharmaco_transport.pdf",
+    "hook": "Suis une molécule devant une membrane et prédis comment elle peut la traverser.",
+    "objectives": [
+      "Expliquer le rôle de la membrane",
+      "Comparer diffusion passive et transport actif",
+      "Relier pH, ionisation et franchissement"
+    ],
+    "steps": [
+      {
+        "page": 4,
+        "title": "La membrane filtre le passage",
+        "simple": "La membrane dessine une frontière qui ne laisse pas passer toutes les molécules de la même façon.",
+        "detail": "La bicouche lipidique favorise certaines molécules par leurs propriétés physicochimiques. Les protéines membranaires offrent d’autres voies de passage, parfois sélectives.",
+        "example": "Imagine deux molécules de même taille dont l’une est chargée. Leur taille seule ne suffit pas à prédire leur passage.",
+        "question": "Pourquoi deux molécules de même taille peuvent-elles traverser différemment ?",
+        "choices": [
+          "Leur charge et leur affinité pour les lipides diffèrent",
+          "La membrane est identique pour toutes les molécules",
+          "La taille détermine à elle seule tout passage"
+        ],
+        "correct": 0,
+        "feedback": "La charge et les interactions avec la bicouche ou les transporteurs comptent."
+      },
+      {
+        "page": 7,
+        "title": "Diffuser dans le sens du gradient",
+        "simple": "En diffusion passive, le mouvement net suit le gradient de concentration.",
+        "detail": "La vitesse de diffusion dépend notamment de la différence de concentration, de la surface d’échange et de la facilité du passage. Une diffusion facilitée peut aussi suivre le gradient grâce à une protéine.",
+        "example": "À surface et perméabilité égales, une différence de concentration plus forte favorise un flux initial plus important.",
+        "question": "Dans quel sens se fait le flux net en diffusion simple ?",
+        "choices": [
+          "Du milieu le plus concentré au moins concentré",
+          "Toujours du sang vers les tissus",
+          "Du milieu le moins concentré au plus concentré"
+        ],
+        "correct": 0,
+        "feedback": "La direction dépend du gradient local entre les deux côtés de la membrane."
+      },
+      {
+        "page": 10,
+        "title": "Le pH change la forme de la molécule",
+        "simple": "Selon le pH, un acide faible peut être surtout chargé ou surtout non chargé.",
+        "detail": "Pour un acide faible, lorsque le pH augmente au-dessus du pKa, la proportion de forme déprotonée et chargée augmente. Cela modifie le passage par diffusion simple sans suffire à prédire toute l’absorption.",
+        "example": "Si le pH est égal au pKa, les deux formes de l’acide faible sont présentes dans les mêmes proportions.",
+        "question": "Que se passe-t-il au-dessus du pKa pour un acide faible ?",
+        "choices": [
+          "La proportion de forme chargée augmente",
+          "La forme chargée disparaît",
+          "Les concentrations restent toujours égales"
+        ],
+        "correct": 0,
+        "feedback": "L’équilibre se déplace vers la forme déprotonée lorsque le pH augmente."
+      },
+      {
+        "page": 15,
+        "title": "Reconnaître un transport actif",
+        "simple": "Une cellule peut déplacer une molécule contre son gradient en utilisant une source d’énergie.",
+        "detail": "Quand le passage dépend d’une protéine en quantité limitée, son activité peut atteindre un maximum. La filtration décrite à la page précédente dépend plutôt de pores et de forces de pression.",
+        "example": "Si l’on augmente fortement la quantité de substrat, un transporteur saturé ne peut pas accélérer indéfiniment.",
+        "question": "Quel mécanisme peut réaliser un transport contre le gradient ?",
+        "choices": [
+          "Un transport actif couplé à une source d’énergie",
+          "Une diffusion passive",
+          "Une diffusion facilitée sans couplage"
+        ],
+        "correct": 0,
+        "feedback": "Franchir un gradient dans ce sens exige un apport d’énergie direct ou indirect."
+      }
+    ]
+  },
+  {
+    "id": "pharmaco_recepteurs",
+    "title": "Mécanismes d’action et récepteurs",
+    "subject": "Pharmacologie",
+    "teacher": "Pr Sékou Bah",
+    "pages": 42,
+    "file": "cours/pharmacologie/pharmaco_recepteurs.pdf",
+    "hook": "Suis le trajet d’un signal, de la liaison à la cible jusqu’à la réponse de la cellule.",
+    "objectives": [
+      "Distinguer cible et récepteur",
+      "Expliquer affinité et sélectivité",
+      "Comparer les quatre familles de récepteurs"
+    ],
+    "steps": [
+      {
+        "page": 7,
+        "title": "Reconnaître la cible",
+        "simple": "Une cible est la structure avec laquelle le médicament interagit pour produire son effet.",
+        "detail": "De nombreuses cibles sont des protéines. Le cours distingue notamment récepteurs, enzymes, canaux et protéines de transport.",
+        "example": "Une enzyme transforme un substrat. La bloquer modifie la quantité de produit formé.",
+        "question": "Un médicament inhibe directement une enzyme. Qu’est cette enzyme ?",
+        "choices": [
+          "Sa cible",
+          "Le produit formé",
+          "Son excipient"
+        ],
+        "correct": 0,
+        "feedback": "Une cible n’est pas nécessairement un récepteur."
+      },
+      {
+        "page": 18,
+        "title": "Affinité et sélectivité",
+        "simple": "L’affinité décrit la liaison à une cible. La sélectivité compare cette préférence entre plusieurs cibles.",
+        "detail": "Une substance sélective se lie plus volontiers à une cible qu’à une autre. La sélectivité est relative et ne signifie pas que la substance ne peut reconnaître qu’une seule cible.",
+        "example": "Un ligand se lie volontiers au récepteur A et moins volontiers à B. Sa préférence pour A renseigne sur sa sélectivité.",
+        "question": "Quelle notion compare plusieurs cibles ?",
+        "choices": [
+          "La sélectivité",
+          "La voie d’administration",
+          "La durée de latence"
+        ],
+        "correct": 0,
+        "feedback": "Une préférence a besoin d’un point de comparaison."
+      },
+      {
+        "page": 22,
+        "title": "Ouvrir directement un canal",
+        "simple": "Un récepteur ionotrope relie la fixation du signal à l’ouverture d’un canal.",
+        "detail": "La liaison peut changer la forme du récepteur et donc le passage des ions. La modification du flux ionique permet une réponse rapide.",
+        "example": "Dans le schéma, place d’abord la liaison, puis l’ouverture et enfin le mouvement des ions.",
+        "question": "Quel effet immédiat attend-on d’un récepteur canal activé ?",
+        "choices": [
+          "Un changement du passage des ions",
+          "La synthèse directe d’une protéine",
+          "Une modification du génome"
+        ],
+        "correct": 0,
+        "feedback": "L’ouverture du canal modifie le flux d’ions avant d’éventuelles réponses ultérieures."
+      },
+      {
+        "page": 28,
+        "title": "Passer par un relais",
+        "simple": "Les récepteurs couplés aux protéines G transmettent le signal à un relais intracellulaire.",
+        "detail": "Le ligand modifie l’état du récepteur, qui modifie à son tour l’activité d’une protéine G. La réponse dépend ensuite des effecteurs auxquels le relais est couplé.",
+        "example": "Dans une chaîne à trois cases, place ligand, récepteur et protéine G dans cet ordre.",
+        "question": "Quel composant est le relais dans cette famille ?",
+        "choices": [
+          "La protéine G",
+          "L’excipient",
+          "Le ligand libéré à l’extérieur"
+        ],
+        "correct": 0,
+        "feedback": "La protéine G fait partie de la chaîne qui transmet le signal à l’intérieur."
+      },
+      {
+        "page": 36,
+        "title": "Enzyme ou noyau : deux suites possibles",
+        "simple": "Certains récepteurs modifient une activité enzymatique. D’autres contrôlent l’expression de gènes.",
+        "detail": "Le cours compare des récepteurs membranaires liés aux kinases (page 36) et des récepteurs intracellulaires ou nucléaires (pages 39 à 41). Leur emplacement et leur relais aident à prévoir la réponse.",
+        "example": "Sur deux schémas, trace soit un signal qui conduit à des phosphorylations, soit un signal qui modifie la transcription.",
+        "question": "Quelle famille agit classiquement en modulant la transcription ?",
+        "choices": [
+          "Les récepteurs nucléaires",
+          "Les récepteurs canaux",
+          "Les canaux ouverts par le voltage"
+        ],
+        "correct": 0,
+        "feedback": "Les récepteurs nucléaires peuvent influencer l’expression des gènes."
+      }
+    ]
+  },
+  {
     "id": "immuno_intro",
     "title": "Cours 1 : Introduction à l'Immunologie (Histoire & Évolution)",
     "subject": "Immunologie",
@@ -461,6 +719,401 @@
         }
       ]
     }
+  },
+  {
+    "id": "immuno_organes",
+    "title": "Les organes lymphoïdes",
+    "subject": "Immunologie",
+    "teacher": "Charles Arama",
+    "pages": 17,
+    "file": "cours/immunologie/immuno_organes.pdf",
+    "hook": "Place la moelle, le thymus, les ganglions et la rate sur une carte de circulation immunitaire.",
+    "objectives": [
+      "Distinguer organes primaires et secondaires",
+      "Comparer les territoires surveillés",
+      "Situer les tissus lymphoïdes des muqueuses"
+    ],
+    "steps": [
+      {
+        "page": 5,
+        "title": "La moelle produit les cellules sanguines",
+        "simple": "La moelle osseuse contient des cellules souches qui peuvent donner naissance aux différents éléments du sang.",
+        "detail": "Les cellules souches hématopoïétiques se renouvellent et donnent des précurseurs de plusieurs lignées. La moelle est aussi un site de maturation des lymphocytes B.",
+        "example": "Dessine une branche quittant une cellule souche et aboutissant à un lymphocyte B.",
+        "question": "Quel organe abrite les cellules souches hématopoïétiques étudiées ?",
+        "choices": [
+          "La moelle osseuse",
+          "La rate",
+          "Un ganglion"
+        ],
+        "correct": 0,
+        "feedback": "La moelle fournit les précurseurs des cellules du sang."
+      },
+      {
+        "page": 6,
+        "title": "Le thymus forme les lymphocytes T",
+        "simple": "Le thymus est un organe lymphoïde primaire où mûrissent les précurseurs des lymphocytes T.",
+        "detail": "Distingue l’origine du précurseur et le lieu où il mûrit. Le précurseur vient de la moelle avant de passer par un environnement thymique qui organise sa maturation.",
+        "example": "Complète le trajet : moelle → thymus → périphérie.",
+        "question": "Où s’effectue la maturation des lymphocytes T ?",
+        "choices": [
+          "Dans le thymus",
+          "Dans le ganglion",
+          "Dans la rate"
+        ],
+        "correct": 0,
+        "feedback": "La maturation thymique précède l’arrivée des lymphocytes T matures en périphérie."
+      },
+      {
+        "page": 9,
+        "title": "La rate surveille le sang",
+        "simple": "La rate réunit des territoires spécialisés dans la surveillance du sang et la gestion des globules rouges.",
+        "detail": "La pulpe blanche participe aux réponses immunitaires. La pulpe rouge contribue notamment à éliminer des globules rouges vieillis. Repère ces régions dans le schéma.",
+        "example": "Un antigène circule dans le sang. Dans la comparaison avec un ganglion, pense d’abord à la rate.",
+        "question": "Quel fluide est directement surveillé par la rate ?",
+        "choices": [
+          "Le sang",
+          "La lymphe afférente d’un ganglion",
+          "La salive"
+        ],
+        "correct": 0,
+        "feedback": "La rate reçoit les antigènes apportés par la circulation sanguine."
+      },
+      {
+        "page": 14,
+        "title": "Ganglions et muqueuses",
+        "simple": "Les ganglions surveillent la lymphe des tissus. Le MALT organise une surveillance au niveau des muqueuses.",
+        "detail": "Dans un ganglion, différentes zones regroupent différents lymphocytes. Pour comparer avec les tissus lymphoïdes des muqueuses, retrouve le MALT à la page 16.",
+        "example": "Sur un dessin, relie un tissu périphérique à un ganglion par un vaisseau lymphatique.",
+        "question": "Quel organe est associé au drainage lymphatique d’un tissu ?",
+        "choices": [
+          "Un ganglion",
+          "Le thymus",
+          "La moelle osseuse"
+        ],
+        "correct": 0,
+        "feedback": "Les ganglions recueillent la lymphe provenant de territoires définis."
+      }
+    ]
+  },
+  {
+    "id": "immuno_cellules",
+    "title": "Les cellules de l’immunité",
+    "subject": "Immunologie",
+    "teacher": "Charles Arama",
+    "pages": 45,
+    "file": "cours/immunologie/immuno_cellules.pdf",
+    "hook": "Apprends à reconnaître une cellule immunitaire par son origine et sa mission.",
+    "objectives": [
+      "Situer l’hématopoïèse",
+      "Comparer phagocytose et présentation",
+      "Distinguer cellules NK, T et B"
+    ],
+    "steps": [
+      {
+        "page": 5,
+        "title": "Partir de la cellule souche",
+        "simple": "L’hématopoïèse produit les cellules du sang à partir de cellules souches.",
+        "detail": "Le cours distingue des lignées dont les descendants ont des fonctions différentes. Une lignée décrit l’origine d’une cellule, tandis que sa mission décrit ce qu’elle fait.",
+        "example": "Une cellule NK appartient à la lignée lymphoïde tout en participant à l’immunité innée.",
+        "question": "Qu’est-ce que l’hématopoïèse ?",
+        "choices": [
+          "La formation des cellules sanguines",
+          "La destruction d’un antigène par un anticorps",
+          "La circulation de la lymphe"
+        ],
+        "correct": 0,
+        "feedback": "Le terme désigne la formation et le développement des cellules du sang."
+      },
+      {
+        "page": 13,
+        "title": "Suivre une phagocytose",
+        "simple": "Un phagocyte s’attache à une particule, l’englobe et peut ensuite la dégrader.",
+        "detail": "L’ingestion forme un compartiment appelé phagosome. Les étapes se distinguent par le lieu où se trouve la particule et ce qui lui arrive.",
+        "example": "Replace « adhérence », « ingestion » et « digestion » dans l’ordre.",
+        "question": "Qu’obtient-on juste après l’ingestion ?",
+        "choices": [
+          "Un phagosome contenant la particule",
+          "Un anticorps libre",
+          "Un lymphocyte mémoire"
+        ],
+        "correct": 0,
+        "feedback": "Le phagosome est le compartiment qui contient ce qui vient d’être internalisé."
+      },
+      {
+        "page": 25,
+        "title": "Les cellules dendritiques relient deux réponses",
+        "simple": "Une cellule dendritique peut capter un antigène puis en présenter des fragments aux lymphocytes T.",
+        "detail": "La présentation organise la rencontre entre un peptide, le CMH et le récepteur T. Elle permet de relier la capture d’un antigène à une réponse adaptative.",
+        "example": "Distingue les actions « capturer » dans un tissu et « présenter » à un lymphocyte.",
+        "question": "Quelle mission caractérise les cellules dendritiques dans ce cours ?",
+        "choices": [
+          "Présenter des antigènes aux lymphocytes T",
+          "Produire la majorité des anticorps",
+          "Transporter l’oxygène"
+        ],
+        "correct": 0,
+        "feedback": "La présentation est un lien entre l’antigène capturé et les lymphocytes T."
+      },
+      {
+        "page": 28,
+        "title": "NK, T, B : trois missions",
+        "simple": "Les NK participent à la surveillance innée. Les lymphocytes T et B portent des récepteurs de reconnaissance spécifiques.",
+        "detail": "Compare les missions des NK à la page 28 aux fonctions des lymphocytes T à la page 31 et des B à la page 39. Les plasmocytes issus de B sécrètent des anticorps.",
+        "example": "Associe « sécréter des anticorps » au plasmocyte et « réponse cytotoxique innée » à la cellule NK.",
+        "question": "Quelle cellule est spécialisée dans la sécrétion d’anticorps ?",
+        "choices": [
+          "Le plasmocyte",
+          "La cellule NK",
+          "Le neutrophile"
+        ],
+        "correct": 0,
+        "feedback": "Le plasmocyte est une cellule différenciée issue du lymphocyte B."
+      }
+    ]
+  },
+  {
+    "id": "immuno_antigenes",
+    "title": "Les antigènes",
+    "subject": "Immunologie",
+    "teacher": "Charles Arama",
+    "pages": 35,
+    "file": "cours/immunologie/immuno_antigenes.pdf",
+    "hook": "Passe de ce qui est reconnu à la petite région qui fait la différence : l’épitope.",
+    "objectives": [
+      "Comparer antigénicité et immunogénicité",
+      "Identifier épitope et haptène",
+      "Expliquer une réaction croisée"
+    ],
+    "steps": [
+      {
+        "page": 6,
+        "title": "Le cas des haptènes",
+        "simple": "Un haptène peut être reconnu mais déclenche mal à lui seul une réponse immunitaire.",
+        "detail": "Le cours présente de petites molécules dont l’immunogénicité peut apparaître lorsqu’elles sont associées à un porteur. Cela aide à distinguer liaison et déclenchement d’une réponse.",
+        "example": "Dans un schéma à deux colonnes, note « reconnu » à gauche et « réponse induite » à droite.",
+        "question": "Que peut apporter une association à un porteur ?",
+        "choices": [
+          "La capacité à induire une réponse",
+          "La disparition de tout épitope",
+          "Le remplacement de l’anticorps"
+        ],
+        "correct": 0,
+        "feedback": "Le porteur aide à rendre l’ensemble immunogène."
+      },
+      {
+        "page": 9,
+        "title": "L’épitope est la région reconnue",
+        "simple": "L’épitope est la partie d’un antigène avec laquelle interagit le récepteur ou l’anticorps.",
+        "detail": "Un même antigène peut porter plusieurs épitopes. Certains correspondent à une suite d’acides aminés, d’autres dépendent de la forme tridimensionnelle et rassemblent des régions éloignées dans la séquence.",
+        "example": "Plie une bande de papier et rapproche deux points éloignés pour visualiser un épitope conformationnel.",
+        "question": "Que désigne un épitope ?",
+        "choices": [
+          "La région reconnue sur l’antigène",
+          "L’ensemble d’un anticorps",
+          "La cellule qui porte un récepteur"
+        ],
+        "correct": 0,
+        "feedback": "L’épitope correspond à la région de contact sur l’antigène."
+      },
+      {
+        "page": 22,
+        "title": "Être reconnu ou déclencher une réponse",
+        "simple": "L’antigénicité concerne la reconnaissance. L’immunogénicité concerne l’induction d’une réponse.",
+        "detail": "Le contexte change l’immunogénicité. La nature moléculaire, la structure et les caractéristiques de l’individu influencent ce qui se passe après la rencontre.",
+        "example": "Une liaison mesurée dans un test renseigne sur la reconnaissance. Il faut d’autres observations pour conclure qu’une réponse est déclenchée.",
+        "question": "Quel terme décrit la capacité à déclencher une réponse ?",
+        "choices": [
+          "Immunogénicité",
+          "Antigénicité",
+          "Cytotoxicité"
+        ],
+        "correct": 0,
+        "feedback": "Une liaison spécifique ne suffit pas à démontrer l’induction d’une réponse."
+      },
+      {
+        "page": 31,
+        "title": "Comprendre la réaction croisée",
+        "simple": "Un récepteur peut reconnaître des régions assez semblables sur deux antigènes distincts.",
+        "detail": "Une réaction croisée s’explique par une ressemblance de la région reconnue. Compare les épitopes au lieu de comparer seulement le nom ou l’origine des deux antigènes.",
+        "example": "Imagine qu’un anticorps reconnaisse un même motif sur deux protéines différentes.",
+        "question": "Quelle comparaison explique le mieux une réaction croisée ?",
+        "choices": [
+          "La ressemblance des épitopes",
+          "Le nombre de pages des deux descriptions",
+          "L’identité complète des protéines"
+        ],
+        "correct": 0,
+        "feedback": "La ressemblance locale peut suffire à permettre une reconnaissance croisée."
+      }
+    ]
+  },
+  {
+    "id": "immuno_lymphocytes_b",
+    "title": "Lymphocytes B et réponse humorale",
+    "subject": "Immunologie",
+    "teacher": "Charles Arama",
+    "pages": 30,
+    "file": "cours/immunologie/immuno_lymphocytes_b.pdf",
+    "hook": "Suis un lymphocyte B depuis sa maturation jusqu’à la production d’anticorps.",
+    "objectives": [
+      "Situer la maturation des B",
+      "Distinguer BCR et anticorps soluble",
+      "Distinguer plasmocyte et lymphocyte B mémoire"
+    ],
+    "steps": [
+      {
+        "page": 7,
+        "title": "Construire un récepteur en plusieurs étapes",
+        "simple": "Le lymphocyte B se développe dans la moelle osseuse et y construit son récepteur.",
+        "detail": "Le cours décrit plusieurs stades. Les segments qui codent les chaînes de l’immunoglobuline sont réarrangés et la cellule est sélectionnée en fonction du récepteur obtenu.",
+        "example": "Dans la frise des pages 7 à 10, repère quand apparaît une immunoglobuline complète à la surface.",
+        "question": "Quel organe est au centre des premiers stades de maturation ?",
+        "choices": [
+          "La moelle osseuse",
+          "Le thymus",
+          "La rate"
+        ],
+        "correct": 0,
+        "feedback": "La maturation des B commence dans la moelle osseuse, avant leur passage en périphérie."
+      },
+      {
+        "page": 18,
+        "title": "Reconnaître avec le BCR",
+        "simple": "Le BCR permet à un lymphocyte B de reconnaître spécifiquement un antigène.",
+        "detail": "Une immunoglobuline membranaire assure la reconnaissance. Des protéines associées, visibles à la page suivante, relaient le signal vers l’intérieur de la cellule.",
+        "example": "Sépare les deux verbes sur le schéma : reconnaître l’antigène puis transmettre le signal.",
+        "question": "Quel composant reconnaît directement l’antigène ?",
+        "choices": [
+          "L’immunoglobuline membranaire",
+          "Un fragment soluble de CMH",
+          "Le noyau de la cellule"
+        ],
+        "correct": 0,
+        "feedback": "La partie immunoglobuline du BCR assure la reconnaissance."
+      },
+      {
+        "page": 20,
+        "title": "Présenter un fragment à un lymphocyte T",
+        "simple": "Un lymphocyte B peut présenter un peptide associé au CMH II.",
+        "detail": "Après la reconnaissance et la capture, l’antigène peut être traité. La présentation permet une autre forme de reconnaissance que la liaison directe au BCR.",
+        "example": "Dessine un premier contact antigène–BCR, puis un second contact entre peptide–CMH et un lymphocyte T.",
+        "question": "Avec quelle molécule le B présente-t-il le peptide dans ce schéma ?",
+        "choices": [
+          "Le CMH II",
+          "Le BCR soluble",
+          "L’immunoglobuline sécrétée"
+        ],
+        "correct": 0,
+        "feedback": "La présentation aux lymphocytes T auxiliaires mobilise le CMH II."
+      },
+      {
+        "page": 21,
+        "title": "Produire des anticorps et garder une mémoire",
+        "simple": "Les plasmocytes sécrètent des anticorps. Les B mémoire conservent la capacité de répondre à nouveau.",
+        "detail": "La réponse humorale met en jeu des immunoglobulines solubles produites après différenciation. La mémoire est une fonction distincte, portée notamment par des lymphocytes B mémoire.",
+        "example": "Dans une carte de révision, écris « sécréter maintenant » et « répondre à nouveau » sur deux branches différentes.",
+        "question": "Quelle cellule sécrète activement les anticorps ?",
+        "choices": [
+          "Le plasmocyte",
+          "Le lymphocyte B naïf",
+          "Le lymphocyte T auxiliaire"
+        ],
+        "correct": 0,
+        "feedback": "Le plasmocyte est spécialisé dans la production d’immunoglobulines sécrétées."
+      }
+    ]
+  },
+  {
+    "id": "immuno_lymphocytes_t",
+    "title": "Lymphocytes T et réponse cellulaire",
+    "subject": "Immunologie",
+    "teacher": "Charles Arama",
+    "pages": 47,
+    "file": "cours/immunologie/immuno_lymphocytes_t.pdf",
+    "hook": "Relie la maturation dans le thymus à la reconnaissance d’un peptide et aux rôles des T.",
+    "objectives": [
+      "Situer les sélections thymiques",
+      "Distinguer TCR, CD3, CD4 et CD8",
+      "Comparer lymphocytes T naïfs et effecteurs"
+    ],
+    "steps": [
+      {
+        "page": 17,
+        "title": "Les deux sélections dans le thymus",
+        "simple": "Le thymus favorise les cellules qui reconnaissent le CMH et élimine une partie de celles qui réagissent trop fortement au soi.",
+        "detail": "La sélection positive vérifie une reconnaissance suffisante du CMH du soi. La sélection négative contribue à la tolérance en limitant la sortie de cellules fortement autoréactives.",
+        "example": "Sur le schéma de maturation, annote un filtre « reconnaître le CMH » et un filtre « limiter l’autoréactivité ».",
+        "question": "Quel processus contribue à écarter les cellules fortement autoréactives ?",
+        "choices": [
+          "La sélection négative",
+          "La présentation par le BCR",
+          "La circulation sanguine"
+        ],
+        "correct": 0,
+        "feedback": "La sélection négative participe à l’acquisition de la tolérance au soi."
+      },
+      {
+        "page": 19,
+        "title": "TCR pour reconnaître, CD3 pour relayer",
+        "simple": "Le TCR reconnaît le peptide présenté. Le complexe CD3 aide à transmettre le signal.",
+        "detail": "Les régions variables du TCR permettent des reconnaissances différentes. Le complexe associé relaie le signal de reconnaissance vers l’intérieur de la cellule.",
+        "example": "Étiquette séparément le site de contact avec le peptide–CMH et la partie qui transmet le signal.",
+        "question": "Quelle partie participe à la transmission du signal ?",
+        "choices": [
+          "CD3",
+          "Le peptide seul",
+          "L’anticorps soluble"
+        ],
+        "correct": 0,
+        "feedback": "Le TCR et CD3 travaillent ensemble avec deux rôles distincts."
+      },
+      {
+        "page": 21,
+        "title": "À quoi servent CD4 et CD8 ?",
+        "simple": "CD4 et CD8 sont des corécepteurs qui aident à reconnaître une présentation par le CMH.",
+        "detail": "Dans le schéma classique, CD4 s’associe au CMH II et CD8 au CMH I. Ces associations donnent un repère pour comparer lymphocytes T auxiliaires et cytotoxiques.",
+        "example": "Apprends les deux couples ensemble : CD4–II et CD8–I.",
+        "question": "Quel couple correspond au schéma classique ?",
+        "choices": [
+          "CD8 et CMH I",
+          "CD8 et CMH II",
+          "CD4 et BCR"
+        ],
+        "correct": 0,
+        "feedback": "CD8 accompagne la reconnaissance d’un peptide présenté par le CMH I."
+      },
+      {
+        "page": 29,
+        "title": "Activer une cellule T naïve",
+        "simple": "Une cellule dendritique peut présenter un antigène et fournir des signaux complémentaires à un lymphocyte T naïf.",
+        "detail": "Le contact peptide–CMH–TCR donne une information de spécificité. Le contexte et les signaux complémentaires participent à décider si la cellule s’active et se différencie.",
+        "example": "Sur le dessin, cherche quel contact reconnaît le peptide et quels contacts l’accompagnent.",
+        "question": "Que représente la liaison entre TCR et peptide–CMH ?",
+        "choices": [
+          "Une reconnaissance spécifique",
+          "Un anticorps déjà sécrété",
+          "Une maturation du lymphocyte B"
+        ],
+        "correct": 0,
+        "feedback": "Cette liaison correspond au signal de reconnaissance."
+      },
+      {
+        "page": 34,
+        "title": "Coordonner ou exercer une réponse",
+        "simple": "Certains T coordonnent la réponse. D’autres peuvent éliminer des cellules cibles.",
+        "detail": "Le cours distingue des populations selon leurs fonctions. Les T auxiliaires modulent les réponses par des signaux. Les T cytotoxiques agissent contre des cellules cibles reconnues.",
+        "example": "Associe à chaque population un verbe : « coordonner » pour un auxiliaire, « éliminer » pour un cytotoxique.",
+        "question": "Quel rôle associe-t-on le plus directement aux T auxiliaires ?",
+        "choices": [
+          "Coordonner des réponses immunitaires",
+          "Sécréter des immunoglobulines",
+          "Former les globules rouges"
+        ],
+        "correct": 0,
+        "feedback": "Les signaux produits par les T auxiliaires orientent l’activité d’autres cellules."
+      }
+    ]
   },
   {
     "id": "bioch_glucides",
@@ -914,6 +1567,188 @@
         }
       ]
     }
+  },
+  {
+    "id": "chimie_beta_lactamines",
+    "title": "Antibiotiques β-lactamines",
+    "subject": "Chimie Thérapeutique",
+    "teacher": "Pr Ousmane Doumbia, Dominique P. Arama et Ousmane Dembélé",
+    "pages": 34,
+    "file": "cours/chimie_therapeutique/chimie_beta_lactamines.pdf",
+    "hook": "Relie le petit cycle β-lactame à la paroi bactérienne et compare les façons de perdre cette activité.",
+    "objectives": [
+      "Reconnaître le noyau β-lactame",
+      "Relier structure et cible",
+      "Distinguer les principaux mécanismes de résistance"
+    ],
+    "steps": [
+      {
+        "page": 7,
+        "title": "Reconnaître le cycle commun",
+        "simple": "Les β-lactamines partagent un cycle amide à quatre atomes.",
+        "detail": "Le cours distingue pénicillines, céphalosporines, carbapénèmes et monobactames selon les éléments qui entourent ce cycle. Commence par repérer le motif commun, puis observe le reste.",
+        "example": "Dans les dessins des quatre classes, entoure une fois le même motif et souligne ce qui varie.",
+        "question": "Quel motif réunit les quatre familles ?",
+        "choices": [
+          "Le cycle β-lactame",
+          "Un noyau stéroïdien",
+          "Une chaîne peptidique identique"
+        ],
+        "correct": 0,
+        "feedback": "Le cycle commun définit le groupe même lorsque le reste de la structure diffère."
+      },
+      {
+        "page": 10,
+        "title": "Un amide dans un petit cycle",
+        "simple": "Le petit cycle rend le groupement amide particulièrement réactif.",
+        "detail": "La géométrie du noyau change la réactivité du carbonyle. L’intégrité du cycle joue donc un rôle dans l’activité de la molécule.",
+        "example": "Compare un amide représenté sur une chaîne à l’amide enfermé dans le cycle à quatre atomes.",
+        "question": "Quel groupement est mis en avant dans le schéma de réactivité ?",
+        "choices": [
+          "Le carbonyle du β-lactame",
+          "Un groupement phosphate",
+          "Une chaîne de sucres libre"
+        ],
+        "correct": 0,
+        "feedback": "Le cours relie la réactivité du noyau à son carbonyle."
+      },
+      {
+        "page": 19,
+        "title": "Bloquer l’assemblage de la paroi",
+        "simple": "Les β-lactamines inhibent des protéines qui participent à l’assemblage du peptidoglycane.",
+        "detail": "Les protéines liant les pénicillines (PLP) comprennent notamment des enzymes de réticulation. Si cette étape est perturbée, la paroi d’une bactérie en croissance est fragilisée.",
+        "example": "Imagine un maillage dont les fils existent mais dont on bloque les points d’attache.",
+        "question": "Quel processus est directement perturbé par l’inhibition des transpeptidases ?",
+        "choices": [
+          "La réticulation du peptidoglycane",
+          "La réplication de l’ADN humain",
+          "Le transport du glucose"
+        ],
+        "correct": 0,
+        "feedback": "La transpeptidation contribue aux liaisons qui consolident le maillage de la paroi."
+      },
+      {
+        "page": 22,
+        "title": "Identifier ce qui empêche l’action",
+        "simple": "La résistance peut changer la molécule, sa cible, ou l’accès à sa cible.",
+        "detail": "Les β-lactamases peuvent hydrolyser le cycle. Une cible modifiée peut diminuer la fixation. La perméabilité et l’efflux influencent aussi la quantité de molécule qui atteint la cible.",
+        "example": "Transforme la liste en trois questions : la molécule reste-t-elle intacte, arrive-t-elle à la cible et peut-elle s’y lier ?",
+        "question": "Quel mécanisme agit en hydrolysant le cycle ?",
+        "choices": [
+          "La production d’une β-lactamase",
+          "L’efflux",
+          "La modification de la cible seule"
+        ],
+        "correct": 0,
+        "feedback": "Une β-lactamase rend la molécule moins apte à agir en ouvrant le cycle."
+      },
+      {
+        "page": 24,
+        "title": "Structure et activité : lire une comparaison",
+        "simple": "Certaines parties de la structure sont indispensables, d’autres peuvent varier.",
+        "detail": "Une variation peut modifier les propriétés de la molécule. La relation structure–activité consiste à comparer les modifications et leurs effets mesurés.",
+        "example": "Dans la figure, repère le noyau à préserver avant de regarder les zones indiquées comme modulables.",
+        "question": "Que compare une étude de relation structure–activité ?",
+        "choices": [
+          "Des modifications chimiques et leurs effets",
+          "Deux dates de publication",
+          "Uniquement les noms commerciaux"
+        ],
+        "correct": 0,
+        "feedback": "L’étude relie un motif chimique à une propriété observée."
+      }
+    ]
+  },
+  {
+    "id": "chimie_analgesiques",
+    "title": "Analgésiques : structure et mécanismes",
+    "subject": "Chimie Thérapeutique",
+    "teacher": "Pr Ousmane Doumbia",
+    "pages": 96,
+    "file": "cours/chimie_therapeutique/chimie_analgesiques.pdf",
+    "hook": "Compare les familles chimiques du cours à partir de leur structure et de leurs effets.",
+    "objectives": [
+      "Distinguer groupes morphiniques et non morphiniques",
+      "Expliquer la notion de relation structure–activité",
+      "Comparer des familles étudiées dans le PDF"
+    ],
+    "steps": [
+      {
+        "page": 8,
+        "title": "La douleur peut avoir des origines différentes",
+        "simple": "Le cours distingue des douleurs selon les mécanismes qui les produisent.",
+        "detail": "Une douleur nociceptive implique l’activation de voies de la nociception. Une douleur neuropathique est liée à une atteinte du système somatosensoriel. Cette distinction est différente de celle entre douleur aiguë et chronique.",
+        "example": "Trace deux axes indépendants : « origine » et « durée ». Une seule étiquette ne suffit pas à décrire les deux.",
+        "question": "Que décrit le mot « neuropathique » ?",
+        "choices": [
+          "Un mécanisme lié au système somatosensoriel",
+          "Une durée automatiquement courte",
+          "Une classe chimique"
+        ],
+        "correct": 0,
+        "feedback": "Le terme décrit une origine ou un mécanisme, indépendamment de la durée."
+      },
+      {
+        "page": 10,
+        "title": "Deux grands ensembles",
+        "simple": "Le cours compare les analgésiques morphiniques et les non morphiniques.",
+        "detail": "La distinction organise les structures et mécanismes présentés. Parmi les non morphiniques, les effets antipyrétiques ou anti-inflammatoires varient d’une famille à l’autre.",
+        "example": "Fais deux colonnes : morphine d’un côté, aspirine et paracétamol de l’autre.",
+        "question": "Quel exemple appartient au groupe morphinique du cours ?",
+        "choices": [
+          "La morphine",
+          "L’aspirine",
+          "Le paracétamol"
+        ],
+        "correct": 0,
+        "feedback": "La morphine sert de référence à la partie sur les morphiniques."
+      },
+      {
+        "page": 14,
+        "title": "Relier la morphine à ses récepteurs",
+        "simple": "La morphine agit sur des récepteurs opioïdes et modifie la transmission des signaux de douleur.",
+        "detail": "L’effet recherché et d’autres effets découlent de l’action sur les systèmes où ces récepteurs sont présents. Ce cadre explique pourquoi la réduction de la douleur ne résume pas toutes les conséquences de la liaison.",
+        "example": "Écris la chaîne « récepteur opioïde → signal modifié → effet » puis retrouve le schéma dans le PDF.",
+        "question": "Quelle cible est étudiée pour la morphine ?",
+        "choices": [
+          "Les récepteurs opioïdes",
+          "Les β-lactamases",
+          "Les immunoglobulines"
+        ],
+        "correct": 0,
+        "feedback": "Les récepteurs opioïdes sont la cible décrite dans cette partie."
+      },
+      {
+        "page": 20,
+        "title": "Comparer les squelettes chimiques",
+        "simple": "Le cours distingue des modifications locales et des changements plus profonds du squelette de référence.",
+        "detail": "Pour lire les figures de la page 20 et des suivantes, repère les parties conservées avant de regarder les différences. Une ressemblance structurale ne suffit pas à prédire exactement un effet.",
+        "example": "Choisis deux structures de la section et entoure seulement leur motif partagé.",
+        "question": "Quelle comparaison faut-il faire d’abord ?",
+        "choices": [
+          "Repérer le motif conservé et les différences",
+          "Comparer seulement les noms",
+          "Trier les noms par ordre alphabétique"
+        ],
+        "correct": 0,
+        "feedback": "Ce repérage rend les comparaisons de structure–activité plus faciles à expliquer."
+      },
+      {
+        "page": 57,
+        "title": "Comparer salicylés et dérivés de l’aniline",
+        "simple": "L’aspirine et le paracétamol sont dans deux familles chimiques différentes.",
+        "detail": "Le cours présente l’aspirine dans les salicylés, puis le paracétamol parmi les dérivés de l’aniline à partir de la page 67. Compare les catégories d’effets sans appliquer à toute une famille une propriété d’un seul exemple.",
+        "example": "Pour chaque exemple, note séparément famille chimique, effet sur la douleur et effet sur la fièvre.",
+        "question": "Quel exemple illustre les salicylés dans ce cours ?",
+        "choices": [
+          "L’aspirine",
+          "Le paracétamol",
+          "La morphine"
+        ],
+        "correct": 0,
+        "feedback": "L’acide acétylsalicylique est le chef de file des salicylés présenté dans le PDF."
+      }
+    ]
   },
   {
     "id": "semio_cardio",

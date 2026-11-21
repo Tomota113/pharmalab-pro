@@ -183,11 +183,18 @@
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       catalog = await response.json();
       if (!Array.isArray(catalog) || !catalog.length) throw new Error('Catalogue vide');
+      const groups = new Map();
       catalog.forEach(item => {
+        if (!groups.has(item.subject)) {
+          const group = document.createElement('optgroup');
+          group.label = item.subject;
+          groups.set(item.subject, group);
+          $('course-select').append(group);
+        }
         const option = document.createElement('option');
         option.value = item.id;
-        option.textContent = `${item.subject} · ${item.title}`;
-        $('course-select').append(option);
+        option.textContent = item.title;
+        groups.get(item.subject).append(option);
       });
       const params = new URLSearchParams(location.search);
       const requestedStep = Number.parseInt(params.get('etape'), 10) - 1;

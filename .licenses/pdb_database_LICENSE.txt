@@ -1,0 +1,2 @@
+Notification: Data from RCSB PDB is subject to their usage policy. Please check the terms at https://www.rcsb.org/pages/usage-policy
+Timestamp: 2026-11-21T14:50:30Z

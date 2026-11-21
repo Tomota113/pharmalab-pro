@@ -1,7 +1,22 @@
 import subjects_data
 import learning_data
+from imported_courses import COURSES
 import json
 import os
+
+for subject in subjects_data.SUBJECTS_DATA:
+    for course_id, imported in COURSES.get(subject['id'], {}).items():
+        steps = imported['steps']
+        subject['courses'].append({
+            'id': course_id,
+            **{key: imported[key] for key in ('title', 'teacher', 'pages')},
+            'file': f"cours/{subject['id']}/{course_id}.pdf",
+            'summary': [step['simple'] for step in steps],
+            'quiz': [{'q': step['question'], 'a': step['feedback']} for step in steps],
+        })
+        learning_data.LEARNING_DATA[course_id] = {
+            key: imported[key] for key in ('hook', 'objectives', 'steps')
+        }
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_FILE = os.path.join(BASE_DIR, 'data', 'pharmacology_db.json')
@@ -710,6 +725,13 @@ html_template = """<!DOCTYPE html>
       <!-- Scrollable Subject Chips -->
       <div class="flex items-center space-x-2 overflow-x-auto pb-1 no-scrollbar text-xs font-semibold" id="subjects-pills-bar">
       </div>
+      <div class="mt-3 border-t border-slate-200 pt-3">
+        <label for="catalog-search" class="block mb-1.5 text-sm font-bold text-slate-800">Chercher dans les cours</label>
+        <input id="catalog-search" type="search" autocomplete="off" placeholder="Ex. lymphocytes B, transport, bêta-lactamines"
+          class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-base text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-200">
+        <p id="catalog-search-status" class="text-sm text-slate-600" role="status"></p>
+        <ul id="catalog-search-results" class="divide-y divide-slate-200"></ul>
+      </div>
     </div>
 
     <!-- ============================================================== -->
@@ -759,8 +781,8 @@ html_template = """<!DOCTYPE html>
         </p>
       </div>
 
-      <!-- Cours 1 Magistral Card for Pharma -->
-      <div id="pharma-magistral-box"></div>
+      <!-- Polycopiés de pharmacologie -->
+      <div id="pharma-magistral-box" class="space-y-4"></div>
 
       <!-- Subtabs for Clinical Pharma -->
       <div class="bg-white border border-slate-200 rounded-2xl p-2 shadow-sm flex items-center space-x-1 sm:space-x-2 overflow-x-auto no-scrollbar text-xs font-bold">
@@ -1432,7 +1454,7 @@ html_template = """<!DOCTYPE html>
           <i data-lucide="${iconName}" class="w-4 h-4"></i>
           <span>${subj.name}</span>
           <span class="text-[10px] px-1.5 py-0.2 rounded-full ${isActive ? 'bg-white/20 text-white' : 'bg-slate-200 text-slate-600'}">
-            ${subj.id === 'pharmacologie' ? '24+1' : subj.courses.length}
+            ${subj.courses.length}
           </span>
         `;
         btn.onclick = () => switchSubject(subj.id);
@@ -1509,11 +1531,65 @@ html_template = """<!DOCTYPE html>
       if (!pharmaSubj || !pharmaSubj.courses.length) return;
 
       box.innerHTML = '';
-      const c = pharmaSubj.courses[0];
-      const card = buildCourseCardEl(c);
-      box.appendChild(card);
+      pharmaSubj.courses.forEach(course => box.appendChild(buildCourseCardEl(course)));
       safeCreateIcons();
     }
+
+    function normalizeSearch(value) {
+      return value.toLowerCase().normalize('NFD').replace(/\\p{Diacritic}/gu, '')
+        .replace(/β/g, 'beta').replace(/[^\\p{L}\\p{N}]+/gu, ' ').trim();
+    }
+
+    const searchInput = document.getElementById('catalog-search');
+    searchInput.addEventListener('input', () => {
+      const resultList = document.getElementById('catalog-search-results');
+      const status = document.getElementById('catalog-search-status');
+      resultList.replaceChildren();
+      const query = normalizeSearch(searchInput.value);
+      if (!query) {
+        status.textContent = '';
+        status.classList.remove('mt-2');
+        return;
+      }
+
+      const words = query.split(' ');
+      let count = 0;
+      SUBJECTS_DATA.forEach(subject => subject.courses.forEach(course => {
+        const searchableText = normalizeSearch([subject.name, course.title, course.teacher].join(' '));
+        if (!words.every(word => searchableText.includes(word))) return;
+        count++;
+        const row = document.createElement('li');
+        row.className = 'flex flex-wrap items-center justify-between gap-2 py-2.5';
+        const title = document.createElement('div');
+        const name = document.createElement('strong');
+        name.className = 'block text-sm text-slate-900';
+        name.textContent = course.title;
+        const category = document.createElement('span');
+        category.className = 'text-xs text-slate-600';
+        category.textContent = subject.name;
+        title.append(name, category);
+        const actions = document.createElement('div');
+        actions.className = 'flex flex-wrap gap-2';
+        function addLink(label, href) {
+          const link = document.createElement('a');
+          link.className = 'rounded-lg bg-blue-50 px-3 py-2 text-xs font-bold text-blue-900 hover:bg-blue-100 focus-visible:outline-blue-700';
+          link.textContent = label;
+          link.href = href;
+          actions.append(link);
+        }
+        if (course.id === 'semio_programme') {
+          addLink('Voir le programme PDF', course.file);
+        } else {
+          const id = encodeURIComponent(course.id);
+          addLink('Apprendre pas à pas', `apprendre.html?cours=${id}`);
+          addLink('Lire le PDF', `lire.html?cours=${id}`);
+        }
+        row.append(title, actions);
+        resultList.append(row);
+      }));
+      status.classList.add('mt-2');
+      status.textContent = count ? `${count} résultat${count === 1 ? '' : 's'}` : 'Aucun cours trouvé. Essaie un autre mot.';
+    });
 
     function buildCourseCardEl(c) {
       const card = document.createElement('div');
