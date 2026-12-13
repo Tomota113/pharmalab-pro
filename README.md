@@ -1,3 +1,27 @@
+<div align="center">
+
+# 🏥 PharmaLab Pro — Offline-First Pharmacology PWA & 3D Molecular Studio
+
+[![Live App](https://img.shields.io/badge/Live%20App-pharmalab--pro--dfgsp2.vercel.app-0D9488?style=for-the-badge&logo=vercel)](https://pharmalab-pro-dfgsp2.vercel.app)
+[![PWA Ready](https://img.shields.io/badge/PWA-100%25%20Offline--First-4F46E5?style=for-the-badge)](https://pharmalab-pro-dfgsp2.vercel.app)
+[![License](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](LICENSE)
+
+**Installable 100% offline-first Progressive Web App (PWA) for medical & pharmacy students combining interactive 3D WebGL `.sdf` molecular visualization, pharmacokinetics `C(t)` curves, clinical prescription auditing, and Anki SM-2 spaced repetition.**
+
+</div>
+
+### Executive Summary (English)
+
+- **Live Production App:** Deployed at **[pharmalab-pro-dfgsp2.vercel.app](https://pharmalab-pro-dfgsp2.vercel.app)** with native Service Worker caching (`sw.js`) for full offline operation on mobile and desktop.
+- **Core Clinical & Computational Modules:**
+  - **3D Molecular & SAR Studio (`3Dmol.js`):** Real-time WebGL inspection of native PubChem `.sdf` drug structures (Paracetamol, Aspirin, Ibuprofen, Celecoxib, Codeine, Tramadol, Morphine, Fentanyl, Naloxone) highlighting catalytic binding sites.
+  - **Interactive Pharmacokinetics Lab (`Chart.js`):** Live plasma concentration `C(t)` modeling modulated by dosage, PO/IV route, distribution volume, and Cockcroft-Gault renal clearance.
+  - **Clinical Prescription Audit & Calculators:** 8 clinical case studies, opioid equianalgesic rotation calculator with safety cross-tolerance reduction, interactive Rumack-Matthew nomogram, and SM-2 spaced repetition flashcards.
+
+*Full French documentation and module breakdown follow below.*
+
+---
+
 # 🏥 PharmaLab Pro • Plateforme d'Excellence en Pharmacologie des Antalgiques
 
 ## Atelier des cours DFGSP3
